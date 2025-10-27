@@ -1,3 +1,5 @@
 Hello! This is a text file for my university repo.
 
 Hello again! This is an edit made on git bash.
+
+Hello once more, I am editing this file again based on part 6 of the first exercise of COMP2000.
